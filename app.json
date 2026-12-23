@@ -1,0 +1,70 @@
+{
+  "expo": {
+    "name": "IronVital",
+    "slug": "ironvital",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "primaryColor": "#0F4C3A",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#121619"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ironvital.app",
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "IronVital uses Face ID to keep your strength and health logs private."
+      }
+    },
+    "android": {
+      "package": "com.ironvital.app",
+      "versionCode": 1,
+      "allowBackup": false,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#121619"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "android.permission.USE_BIOMETRIC",
+        "android.permission.VIBRATE",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.POST_NOTIFICATIONS"
+      ],
+      "blockedPermissions": [
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.USE_EXACT_ALARM",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sqlite",
+      [
+        "expo-notifications",
+        {
+          "color": "#0F4C3A",
+          "defaultChannel": "ironvital-reminders"
+        }
+      ],
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Allow IronVital to protect your private strength and nutrition logs."
+        }
+      ],
+      "expo-asset",
+      "expo-font",
+      "./plugins/withPelviFlowQueries"
+    ]
+  }
+}

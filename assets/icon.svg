@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" rx="220" fill="#121619"/>
+  <polygon points="512,118 846,311 846,713 512,906 178,713 178,311" fill="#0F4C3A" opacity="0.95"/>
+  <polygon points="512,158 810,331 810,693 512,866 214,693 214,331" fill="none" stroke="#D97706" stroke-width="18" opacity="0.9"/>
+  <!-- Bold flat 2D dumbbell silhouette -->
+  <rect x="330" y="476" width="364" height="72" rx="18" fill="#F6F8F7"/>
+  <rect x="268" y="392" width="66" height="240" rx="18" fill="#F6F8F7"/>
+  <rect x="208" y="424" width="48" height="176" rx="14" fill="#D97706"/>
+  <rect x="690" y="392" width="66" height="240" rx="18" fill="#F6F8F7"/>
+  <rect x="768" y="424" width="48" height="176" rx="14" fill="#D97706"/>
+  <!-- Pulse / Vital chevron -->
+  <path d="M432 512 L478 512 L502 454 L530 568 L554 512 L592 512" fill="none" stroke="#0F4C3A" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
